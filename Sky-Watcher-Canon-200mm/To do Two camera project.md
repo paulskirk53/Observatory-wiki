@@ -7,3 +7,5 @@
 	- [ ] Mount the camera mounting bracket onto the aluminium plate
 	- [ ] Make a wooden support clamp for the Canon 2x extender, as per the one in the storage box in garage
 	- [ ] fix to aluminium plate
+- [ ] Secure the USB PSU for the dew heaters onto the aluminium plate
+- [ ] make a dew collar for the second 200mm lens - this could simply be the dew heater overlapping the end of the lens
